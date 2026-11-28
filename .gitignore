@@ -1,0 +1,11 @@
+.local/
+.env
+.env.*
+node_modules/
+coverage/
+*.log
+*.zip
+*.pem
+*.key
+*teacher-only*
+!private/course.enc
